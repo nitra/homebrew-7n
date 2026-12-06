@@ -1,23 +1,23 @@
 class Tea < Formula
   desc "Forgejo-first command-line client"
   homepage "https://git.7n.ai/nitra/tea"
-  version "0.26.1"
+  version "0.26.2"
   license "MIT"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/tea-release/darwin-arm64/01a236ca-164a-7d93-b3bc-9484fe3ec10d/tea-aarch64-apple-darwin.tar.gz"
-      sha256 "c5ab0248d3dba0e94d8c292c965a16a63c3f07dccc102ab01b6444107342318e"
+      url "https://7n.ai/artifacts/tea-release/darwin-arm64/01a24b7f-2232-7203-b6ef-6e7d1ff3c15e/tea-aarch64-apple-darwin.tar.gz"
+      sha256 "c12033c10106009667bb842061f7496f0f5a6e2864492d4f93434ef3ec340bac"
     else
       odie "tea: Intel macOS is not supported"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
-      url "https://7n.ai/artifacts/tea-release/linux-x86-64/01a236b9-6567-7ad1-91ce-2bd671707382/tea-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9421b09951254439d9543f00db26f055fb3fda33d95f38f9d894922906605306"
+      url "https://7n.ai/artifacts/tea-release/linux-x86-64/01a24b8b-f8b6-76c2-be02-7420c783b5d3/tea-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "786f9460ff4777899fb20789836d5aa6b8aaa9864e1c6199a06cbb97454747b8"
     elsif Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/tea-release/linux-arm64/01a236cf-033c-7181-9aa3-4995aae7317a/tea-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8dbd8153cb6cd752202c3c143e3e6206a98dac91d8da1e3b5ffbb0a730d9f469"
+      url "https://7n.ai/artifacts/tea-release/linux-arm64/01a24b82-87ff-7de3-9bbc-894def9e6d68/tea-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "678f47ef514b75aed45bf01812ab483de37af8bcc79d921c841322e5bd1d3618"
     else
       odie "tea: this Linux architecture is not supported"
     end
