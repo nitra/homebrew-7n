@@ -1,23 +1,23 @@
 class Schema < Formula
   desc "Ory-authenticated publisher for Apicurio Registry JSON schemas"
   homepage "https://schema.7n.ai/"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/schema-release/01a13906-5597-73a0-a522-97793d1bbe22/schema-aarch64-apple-darwin.tar.gz"
-      sha256 "ca3255cdf12e53eea9f285bedb3a0fe826654ea952c7b1cb069baf352e216a2c"
+      url "https://7n.ai/artifacts/schema-release/01a24c61-0017-7101-b877-42d21bc53ead/schema-aarch64-apple-darwin.tar.gz"
+      sha256 "196714f1080b9dab38240a3a674b3d111412cb342f01088c27f5c1cb19e9b6ac"
     else
       odie "schema: Intel macOS is not supported"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
-      url "https://7n.ai/artifacts/schema-release/01a13906-5597-73a0-a522-97793d1bbe22/schema-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cafb386928e3d2046d6f7864454e9d453f70fa2693c0e78789d14bccb9b9c1aa"
+      url "https://7n.ai/artifacts/schema-release/01a24c61-0017-7101-b877-42d21bc53ead/schema-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "977e400d3b9a9d1acb18fdaca7ad92ed806945bb072db7055bbd2a81ba95e181"
     elsif Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/schema-release/01a13906-5597-73a0-a522-97793d1bbe22/schema-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c325c1b4aa949ca3e4077899a931a8441dc649809cceb07377fbeec6fcfe9bc1"
+      url "https://7n.ai/artifacts/schema-release/01a24c61-0017-7101-b877-42d21bc53ead/schema-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b0791558717fec024f0c8042877af3bf56839d7240022d2038969e2c42d0f059"
     else
       odie "schema: this Linux architecture is not supported"
     end
