@@ -1,23 +1,23 @@
 class G < Formula
   desc "g CLI - git delta tool"
   homepage "https://git.7n.ai/7n/g"
-  version "0.2.6"
+  version "0.2.7"
   license "MIT"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/g-release/01a24a6d-e4ad-7a30-b0cc-f894525f1007/g-aarch64-apple-darwin.tar.gz"
-      sha256 "abc0eda277ec72995581fbdf3facaa6a18b07706206222e4919b0487fce90d0b"
+      url "https://7n.ai/artifacts/g-release/01a24fcf-e016-7621-8e42-bb0c19c8eb68/g-aarch64-apple-darwin.tar.gz"
+      sha256 "157572e3140e686cdc4fe998688bf34c69f31b03775faa7cfef53a132cf80a2e"
     else
       odie "g: Intel macOS is not supported"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
-      url "https://7n.ai/artifacts/g-release/01a24a6d-e4ad-7a30-b0cc-f894525f1007/g-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5e5d76c0a0067541d4b37c9d697533aa4b369d4eaac2403a30bc300c5db904ee"
+      url "https://7n.ai/artifacts/g-release/01a24fcf-e016-7621-8e42-bb0c19c8eb68/g-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a0fc9f48844f6dc4581824697973270082f394da49a88f91f6078d7ae96785cd"
     elsif Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/g-release/01a24a6d-e4ad-7a30-b0cc-f894525f1007/g-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8b3b7a00c1dd494e2dbff7d70a247d7a567774f0ccee25ee278ef08475ad0f87"
+      url "https://7n.ai/artifacts/g-release/01a24fcf-e016-7621-8e42-bb0c19c8eb68/g-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "67dd5ec7acc09b51f942d907b475d64983274595209c4cac091bff50c605e9fa"
     else
       odie "g: this Linux architecture is not supported"
     end
