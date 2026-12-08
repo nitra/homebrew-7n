@@ -1,23 +1,23 @@
 class Rules < Formula
   desc "CLI еталонних правил і skills @7n/rules"
   homepage "https://git.7n.ai/rules/cli"
-  version "1.12.0"
+  version "1.13.0"
   license "Apache-2.0"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/rules-cli-release/01a244e3-4d94-7eb0-bd07-6c73a8517076/rules-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "eb2042f13df860ca7ba499814330403ca1a3ea49a62df6152bf540d86917ff0a"
+      url "https://7n.ai/artifacts/rules-cli-release/01a254eb-934a-76f1-b0b1-bc6756338ea7/rules-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "c83efd1ffb997472bd69f05b9edcceef3888eedcbc6ac1744c0d84b5e9e1633b"
     else
       odie "rules: Intel macOS is not supported"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
-      url "https://7n.ai/artifacts/rules-cli-release/01a244e3-4d94-7eb0-bd07-6c73a8517076/rules-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ac70542558c223892f4da9ce6e5b61642961d05e99c0a1ec924fa40388079a72"
+      url "https://7n.ai/artifacts/rules-cli-release/01a254eb-934a-76f1-b0b1-bc6756338ea7/rules-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6555af5420be7166e6bba8259fee002f2964f51ce60308232a5b8f67e386491d"
     elsif Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/rules-cli-release/01a244e3-4d94-7eb0-bd07-6c73a8517076/rules-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "076c52e12fc1825ae9417524347215acd9f3bc8880f3362f3d7df980ce8c0b38"
+      url "https://7n.ai/artifacts/rules-cli-release/01a254eb-934a-76f1-b0b1-bc6756338ea7/rules-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d98920e39975a7af9e06070dd505f00f5eeb4c9749fa75a15d9c9c0962f28611"
     else
       odie "rules: this Linux architecture is not supported"
     end
