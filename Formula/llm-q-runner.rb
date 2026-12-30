@@ -1,12 +1,12 @@
 class LlmQRunner < Formula
   desc "llm-q runner"
   homepage "https://git.7n.ai/7n/llm-q"
-  version "0.9.3"
+  version "0.9.4"
   license "MIT"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://7n.ai/artifacts/llm-q-release/01a2c22b-22f9-7e81-a43b-6993fbc5357c/llm-q-runner-aarch64-apple-darwin.tar.gz"
-      sha256 "f6cdf30f4375dbe1a6d451600b793e90c49f18a152a56a9b2fdeab09bf326c0c"
+      url "https://7n.ai/artifacts/llm-q-release/01a2c689-a750-7c70-9101-7ff147013dd1/llm-q-runner-aarch64-apple-darwin.tar.gz"
+      sha256 "f918317e0c9eddfb9ec66b02e8ca9377c7c12f0354cf413fb9d586ec427777c0"
     else
       odie "llm-q-runner: Intel macOS is not supported"
     end
